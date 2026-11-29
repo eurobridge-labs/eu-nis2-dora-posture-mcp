@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eurobridge-labs/eu-nis2-dora-posture-mcp",
+  "title": "EU NIS2 & DORA External Domain Posture MCP Server",
+  "description": "Review public DNS, email policy and HTTPS posture for a domain or portfolio of suppliers.",
+  "version": "0.1.0",
+  "websiteUrl": "https://apify.com/eurobridge-labs/eu-nis2-dora-posture-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://eurobridge-labs--eu-nis2-dora-posture-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token as a Bearer credential",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {APIFY_TOKEN}",
+          "variables": {
+            "APIFY_TOKEN": {
+              "description": "Your Apify API token",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
