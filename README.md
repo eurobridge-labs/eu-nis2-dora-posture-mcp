@@ -84,3 +84,14 @@ The workflow makes a billable batch request to Apify.
 | `vendor-portfolio-audit` | $0.05 |
 
 Invalid input and upstream failures incur zero Actor event charges. Apify platform usage may be billed separately.
+
+## Part of the EuroBridge Labs EU Compliance MCP Suite
+
+[Compare pricing, Registry listings and client setup](https://github.com/eurobridge-labs).
+
+| Actor | Apify Store |
+| --- | --- |
+| [CRA dependency and SBOM audits](https://github.com/eurobridge-labs/eu-cra-euvd-compliance-mcp) | [Store](https://apify.com/eurobridge-labs/eu-cra-euvd-compliance-mcp) |
+| [VIES VAT, sanctions and LEI checks](https://github.com/eurobridge-labs/eu-vies-sanctions-lei-mcp) | [Store](https://apify.com/eurobridge-labs/eu-vies-sanctions-lei-mcp) |
+| [Peppol and e-invoice validation](https://github.com/eurobridge-labs/eu-peppol-einvoice-mcp) | [Store](https://apify.com/eurobridge-labs/eu-peppol-einvoice-mcp) |
+| [NIS2 and DORA domain posture](https://github.com/eurobridge-labs/eu-nis2-dora-posture-mcp) | [Store](https://apify.com/eurobridge-labs/eu-nis2-dora-posture-mcp) |
